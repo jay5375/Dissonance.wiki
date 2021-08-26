@@ -14,6 +14,7 @@
 * user `has_many` servers 
 * user `has_many` channels `through` servers 
 * user `has_many` messages, `dependent: destroy`
+
 `servers`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
