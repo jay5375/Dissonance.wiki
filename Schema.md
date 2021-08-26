@@ -43,3 +43,10 @@
 * channel `has_many` messages
 
 # `messages`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `body`       | string    | not null, unique               |
+| `author_id`  | integer   | not null, foreign key, indexed |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
