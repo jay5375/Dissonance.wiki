@@ -1,4 +1,4 @@
-`users`
+# `users`
 | column name     | data type  | details               |
 |-----------------|------------|-----------------------|
 | `id`              | integer    | not null, primary key |
@@ -15,7 +15,7 @@
 * user `has_many` channels `through` servers 
 * user `has_many` messages, `dependent: destroy`
 
-`servers`
+# `servers`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
