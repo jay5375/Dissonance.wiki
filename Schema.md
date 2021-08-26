@@ -23,6 +23,9 @@
 | `owner_id`    | integer   | not null, foreign key, indexed |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+* title `unique: true`
+* server `belongs_to` user
+* server `has_many` channels
 
 # `channels`
 | column name  | data type | details                        |
@@ -33,3 +36,10 @@
 | `server_id`  | integer   | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+* index on `owner_id`
+* index on `server_id`
+* channel `belongs_to` server
+* channel `belongs_to` user 
+* channel `has_many` messages
+
+# `messages`
