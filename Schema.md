@@ -14,3 +14,11 @@
 * user `has_many` servers 
 * user `has_many` channels `through` servers 
 * user `has_many` messages, `dependent: destroy`
+`servers`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `title`      | string    | not null, unique               |
+| `owner_id`   | integer   | not null, foreign key, indexed |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
