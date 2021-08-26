@@ -8,5 +8,9 @@
 | `date_of_birth`   | date       | not null              |
 | `created_at`      | datetime   | not null              |
 | `updated_at`      | datetime   | not null              |
-* index on email, unique: true 
-* index on username, unique: true 
+* index on `email, unique: true` 
+* index on `username, unique: true`
+* index on `session_token, unique: true`
+* user `has_many` servers 
+* user `has_many` channels `through` servers 
+* user `has_many` messages, `dependent: destroy`
