@@ -50,3 +50,6 @@
 | `author_id`  | integer   | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+*index on `author_id`
+* message `belongs_to` user
+
