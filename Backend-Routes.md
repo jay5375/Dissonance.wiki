@@ -27,6 +27,6 @@
 * `GET /api/servers/:server_id/channels`
 * `POST /api/servers/:server_id/channels 
 * `PATCH /api/channels/:channel_id`
-* `DELETE /api/channels/:channel_id
+* `DELETE /api/channels/:channel_id`
 
 
