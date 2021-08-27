@@ -12,6 +12,6 @@
 * `POST /api/users`
 * `PATCH /api/users/:user_id`
 * `DELETE /api/users/:user_id`
-* `GET /api/servers/:server_id/users
-* `GET /api/messages/:author_id
+* `GET /api/servers/:server_id/users`
+* `GET /api/messages/:author_id`
 
