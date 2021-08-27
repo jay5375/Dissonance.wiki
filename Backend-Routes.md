@@ -1,11 +1,11 @@
 # HTML 
 * `GET /` `StaticPagesController#root`
 
+# API Endpoints 
 ## `sessions`
 * `POST /api/session`
 * `DELETE /api/session`
 
-# API Endpoints 
 ## `users`
 * `GET /api/users/:current_user_id`
 * `GET /api/servers/:server_id/users`
@@ -14,4 +14,19 @@
 * `DELETE /api/users/:user_id`
 * `GET /api/servers/:server_id/users`
 * `GET /api/messages/:author_id`
+
+## `servers`
+* `GET /api/servers`
+* `GET /api/servers/:server_id`
+* `GET /api/users/:user_id/servers`
+* `POST /api/servers` 
+* `PATCH /api/servers/:server_id
+* `DELETE /api/servers/:server_id 
+
+## `channels`
+* `GET /api/servers/:server_id/channels`
+* `POST /api/servers/:server_id/channels 
+* `PATCH /api/channels/:channel_id`
+* `DELETE /api/channels/:channel_id
+
 
