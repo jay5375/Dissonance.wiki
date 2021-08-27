@@ -29,4 +29,10 @@
 * `PATCH /api/channels/:channel_id`
 * `DELETE /api/channels/:channel_id`
 
+## `messages`
+* `GET /api/channels/:channel_id/messages
+* `POST /api/messages`
+* `PATCH /api/messages/:message_id`
+* `DELETE /api/messages/:message_id
+
 
