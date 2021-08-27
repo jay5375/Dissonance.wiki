@@ -19,8 +19,8 @@
 * `GET /api/servers/:server_id` Returns a specific server 
 * `GET /api/users/:user_id/servers` Returns list of servers a user has joined 
 * `POST /api/servers` Create new server
-* `PATCH /api/servers/:server_id Update a server 
-* `DELETE /api/servers/:server_id Delete a server
+* `PATCH /api/servers/:server_id` Update a server 
+* `DELETE /api/servers/:server_id` Delete a server
 
 ## `channels`
 * `GET /api/servers/:server_id/channels` Return all channels on a server
