@@ -64,13 +64,13 @@
         messages: {
             1: {
                 id: 1,
-                body: 'asd'
+                body: 'asd',
                 authorId: 1,
                 createdAt: ''
             },
             2: {
                 id: 2,
-                body: 'asdf'
+                body: 'asdf',
                 authorId: 2,
                 createdAt: ''
             },
