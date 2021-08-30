@@ -37,7 +37,7 @@
             3: {
                 id: 3, 
                 title: 'Random',
-                description: 'Random server'
+                description: 'Random server',
                 ownerId: 3
             }
         },
