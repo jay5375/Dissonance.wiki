@@ -82,12 +82,16 @@
             }
         },
         session: {
-            1: {
                 currentUserId: 1
-            }
+        },
+        ui: {
+           loading: false, 
+            modal: 'Sign Up',
+            modal: 'Sign In
         },
         errors: {
-            
+            signIn: ['Invalid Email', 'Invalid Password'],
+            signUp: ['Username taken', 'Invalid Username', 'Invalid Password']
         }
     }
 }
