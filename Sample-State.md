@@ -5,20 +5,17 @@
             1: {
                 id: 1, 
                 email: 'demouser@dissonance.com',
-                username: 'demo_user',
-                imageUrl: ''
+                username: 'demo_user'
             },
             2: {
                 id: 2,
                 email: 'test@dissonance.com',
-                username: 'test',
-                imageUrl: ''
+                username: 'test'
             },
             3: {
                 id: 3,
                 email: 'Jonw@dissonance.com',
-                username: 'JonW',
-                imageUrl: ''
+                username: 'JonW'
             }
         },
         servers: {
