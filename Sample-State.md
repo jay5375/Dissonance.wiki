@@ -25,13 +25,13 @@
             1: {
                 id: 1, 
                 title: 'General',
-                description: 'General server'
+                description: 'General server',
                 ownerId: 2
             },
             2: {
                 id: 2, 
                 title: 'test',
-                description: 'testing server'
+                description: 'testing server',
                 ownerId: 1
             },
             3: {
@@ -76,7 +76,7 @@
             },
             3: {
                 id: 3,
-                body: 'asdg'
+                body: 'asdg',
                 authorId: 3,
                 createdAt: ''
             }
