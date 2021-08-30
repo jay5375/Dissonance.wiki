@@ -87,7 +87,7 @@
         ui: {
            loading: false, 
             modal: 'Sign Up',
-            modal: 'Sign In
+            modal: 'Sign In'
         },
         errors: {
             signIn: ['Invalid Email', 'Invalid Password'],
