@@ -24,3 +24,12 @@
 * /channels/:id
   * MessageIndex 
      * MessageIndexItem
+* /servers/home/friendId
+  * FriendIndex
+    * FriendIndexItem
+# Modals
+* Create server / channel 
+* Settings
+* Friend Profile 
+
+
