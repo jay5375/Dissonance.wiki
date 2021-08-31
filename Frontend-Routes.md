@@ -14,3 +14,13 @@
 * /signup
   * SignUpForm
 # Logged In
+* /servers/home
+  * ServerSideBar
+   * ServerIndex 
+     * ServerIndexItem
+* /servers/:id 
+  * ChannelIndex
+    *ChannelIndexItem
+* /channels/:id
+  * MessageIndex 
+    * MessageIndexItem
