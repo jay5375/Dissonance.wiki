@@ -17,10 +17,10 @@
 * /servers/home
   * ServerSideBar
    * ServerIndex 
-     * ServerIndexItem
+      * ServerIndexItem
 * /servers/:id 
   * ChannelIndex
-    *ChannelIndexItem
+     * ChannelIndexItem
 * /channels/:id
   * MessageIndex 
-    * MessageIndexItem
+     * MessageIndexItem
