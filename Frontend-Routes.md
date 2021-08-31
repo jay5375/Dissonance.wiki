@@ -4,7 +4,7 @@
     * `Server navbar`
     * Main component 
     * `Footer`
-# `Logged Out`
+# Logged Out
 * `/`
   * `Splash Content` 
   * `LoginButton`
@@ -13,7 +13,7 @@
   * `LoginForm` 
 * `/signup`
   * `SignUpForm`
-# `Logged In`
+# Logged In
 * `/servers/home`
   * `ServerSideBar`
    * `ServerIndex` 
