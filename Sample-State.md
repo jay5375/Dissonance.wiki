@@ -21,19 +21,16 @@
         servers: {
             1: {
                 id: 1, 
-                title: 'General',
                 name: 'General server',
                 ownerId: 2
             },
             2: {
                 id: 2, 
-                title: 'test',
                 name: 'testing server',
                 ownerId: 1
             },
             3: {
                 id: 3, 
-                title: 'Random',
                 name: 'Random server',
                 ownerId: 3
             }
@@ -86,15 +83,15 @@
                 id: 2,
                 body: 'asdf',
                 authorId: 2,
-                channelId: 1,
-                serverId: 2,
+                channelId: 2,
+                serverId: 3,
                 createdAt: ''
             },
             3: {
                 id: 3,
                 body: 'asdg',
                 authorId: 3,
-                channelId: 1,
+                channelId: 2,
                 serverId: 2,
                 createdAt: ''
             }
