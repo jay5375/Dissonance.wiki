@@ -1,55 +1,51 @@
 # `users`
-| column name     | data type  | details               |
-|-----------------|------------|-----------------------|
-| `id`              | integer    | not null, primary key |
-| `email`           | string     | not null, unique      |
-| `username`        | string     | not null, unique      |
-| `password_digest` | string     | not null              |
-| `date_of_birth`   | date       | not null              |
-| `created_at`      | datetime   | not null              |
-| `updated_at`      | datetime   | not null              |
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `email`           | string    | not null, unique, indexed |
+| `username`        | integer   | not null                  |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, unique, indexed |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 * index on `email, unique: true` 
-* index on `username, unique: true`
 * index on `session_token, unique: true`
-* user `has_many` servers 
-* user `has_many` channels `through` servers 
-* user `has_many` messages, `dependent: destroy`
+
 
 # `servers`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `title`       | string    | not null, unique               |
+| `title`       | string    | not null, unique, indexed               |
 | `owner_id`    | integer   | not null, foreign key, indexed |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* title `unique: true`
-* server `belongs_to` user
-* server `has_many` channels
+* index on `title`
+* index on `owner_id`
+* `owner_id` references `users`
 
 # `channels`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `title`      | string    | not null, unique               |
-| `owner_id`   | integer   | not null, foreign key, indexed |
+| `title`      | string    | not null, unique, indexed      |
 | `server_id`  | integer   | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
-* index on `owner_id`
 * index on `server_id`
-* channel `belongs_to` server
-* channel `belongs_to` user 
-* channel `has_many` messages
+* `server_id` references `servers`
+
 
 # `messages`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `body`       | string    | not null, unique               |
+| `server_id`  | integer   | not null, foreign key, indexed |
 | `author_id`  | integer   | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * index on `author_id`
-* message `belongs_to` user
+* index on `user_id`
+* `author_id` references `users`
+* `server_id` references `servers`
 
