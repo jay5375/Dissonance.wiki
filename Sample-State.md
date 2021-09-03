@@ -38,6 +38,23 @@
                 ownerId: 3
             }
         },
+        userServers: {
+            1: {
+                id: 1,
+                userId: 1,
+                serverId: 1
+             },
+            2: {
+                id: 2,
+                userId: 3,
+                serverId: 1
+             },
+            3: {
+                id: 3,
+                userId: 1,
+                serverId: 2
+             },
+
         channels: {
             1: {
                 id: 1, 
