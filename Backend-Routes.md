@@ -7,12 +7,10 @@
 * `DELETE /api/session` User logout
 
 ## `users`
-* `GET /api/users/:current_user_id` Current user show page 
-* `GET /api/servers/:server_id/users` Returns all users that belong to a server
-* `POST /api/users` Create a new user 
-* `PATCH /api/users/:user_id` Update user information 
-* `DELETE /api/users/:user_id` Delete a user 
-* `GET /api/messages/:author_id` Returns messages belong to a user
+* `GET /api/users/:id` returns user and relevant user info
+* `POST /api/users` create new user then redirects to user page 
+* `PATCH /api/users/:id` edit user info 
+* `DELETE /api/users/:id` delete user 
 
 ## `servers`
 * `GET /api/servers` Returns a list of all servers 
@@ -23,15 +21,18 @@
 * `DELETE /api/servers/:server_id` Delete a server
 
 ## `channels`
-* `GET /api/servers/:server_id/channels` Return all channels on a server
-* `POST /api/servers/:server_id/channels` Create a new channel
-* `PATCH /api/channels/:channel_id` Edit a channel
-* `DELETE /api/channels/:channel_id` Delete a channel
+* `GET /api/channels/:id` returns a channel and it's messages
+* `POST /api/channels` creates new channel
+* `PATCH /api/channels/:id` edit specific channel
+* `DELETE /api/channels/:id` deletes a channel 
 
 ## `messages`
-* `GET /api/channels/:channel_id/messages` Return messages belonging to a channel
-* `POST /api/messages` Create a new message
-* `PATCH /api/messages/:message_id` Edit a message
-* `DELETE /api/messages/:message_id` Delete a message 
+* `POST /api/messages` creates a new message 
+* `PATCH /api/messages/:id` edit a message
+* `DELETE /api/messages/:id` delete a message 
+
+## `direct_messages
+* `GET /api/users/:user_id/direct_messages` returns all direct messages belonging to a user 
+* `POST /api/direct_messages` create a new direct message
 
 
