@@ -42,13 +42,14 @@
 | `id`         | integer   | not null, primary key          |
 | `server_id`  | integer   | not null, foreign key, indexed |
 | `author_id`  | integer   | not null, foreign key, indexed |
+| `channel_id`  | integer   | not null, foreign key, indexed |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * index on `author_id`
 * index on `user_id`
 * `author_id` references `users`
 * `server_id` references `servers`
-
+* `channel_id` references channels 
 # `direct_messages`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
