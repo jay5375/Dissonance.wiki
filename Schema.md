@@ -49,3 +49,11 @@
 * `author_id` references `users`
 * `server_id` references `servers`
 
+# `direct_messages`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
+
+
