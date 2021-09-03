@@ -49,7 +49,7 @@
 * index on `user_id`
 * `author_id` references `users`
 * `server_id` references `servers`
-* `channel_id` references channels 
+* `channel_id` references `channels`
 # `direct_messages`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
