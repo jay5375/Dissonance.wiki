@@ -12,8 +12,7 @@
   * `SignUpForm`
 # Logged In
 * `/servers/home`
-  * `UserIndex`
-   * `ServerIndex` 
+  * `UserIndex` 
       * `ServerIndexItem`
 * `/servers/:id` 
   * `ChannelIndex`
