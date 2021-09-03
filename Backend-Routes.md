@@ -31,7 +31,7 @@
 * `PATCH /api/messages/:id` edit a message
 * `DELETE /api/messages/:id` delete a message 
 
-## `direct_messages
+## `direct_messages`
 * `GET /api/users/:user_id/direct_messages` returns all direct messages belonging to a user 
 * `POST /api/direct_messages` create a new direct message
 
