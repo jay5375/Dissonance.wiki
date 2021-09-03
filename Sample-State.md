@@ -78,18 +78,24 @@
                 id: 1,
                 body: 'asd',
                 authorId: 1,
+                channelId: 1,
+                serverId: 2,
                 createdAt: ''
             },
             2: {
                 id: 2,
                 body: 'asdf',
                 authorId: 2,
+                channelId: 1,
+                serverId: 2,
                 createdAt: ''
             },
             3: {
                 id: 3,
                 body: 'asdg',
                 authorId: 3,
+                channelId: 1,
+                serverId: 2,
                 createdAt: ''
             }
         },
