@@ -60,19 +60,16 @@
             1: {
                 id: 1, 
                 title: 'General',
-                ownerId: 1,
                 serverId: 1
             },
             2: {
                 id: 2, 
                 title: 'Testing',
-                ownerId: 3,
                 serverId: 3
             },
             3: {
                 id: 3, 
                 title: 'Random',
-                ownerId: 2,
                 serverId: 2
             }
         },
