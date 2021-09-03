@@ -1,21 +1,18 @@
 # Organization for Frontend Components
 * `Root` 
   * `App`
-    * `Server navbar`
+    * `NavLinks`
     * Main component 
-    * `Footer`
 # Logged Out
 * `/`
   * `Splash Content` 
-  * `LoginButton`
-  * `LogoutButton`
 * `/login` 
   * `LoginForm` 
 * `/signup`
   * `SignUpForm`
 # Logged In
 * `/servers/home`
-  * `ServerSideBar`
+  * `UserIndex`
    * `ServerIndex` 
       * `ServerIndexItem`
 * `/servers/:id` 
@@ -24,12 +21,12 @@
 * `/channels/:id`
   * `MessageIndex` 
      * `MessageIndexItem`
-* `/servers/home/friendId`
-  * `FriendIndex`
-    * `FriendIndexItem`
+* `/servers/home/:user_id`
+  * `DirectMessagesIndex`
+    * `MessageIndexItem`
 # Modals
 * Create server / channel 
 * Settings
-* Friend Profile 
+* Profiles 
 
 
